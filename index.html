@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <title>Trò chơi từ vựng Bài 9</title>
+  <style>
+    body {
+      background: #111;
+      color: #fff;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 20px;
+    }
+
+    h1 {
+      font-size: 32px;
+      margin-bottom: 20px;
+    }
+
+    #question-area {
+      margin: 30px 0;
+    }
+
+    #hira {
+      font-size: 60px;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+
+    #kanji-han {
+      font-size: 24px;
+      color: yellow;
+    }
+
+    .answers {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+      max-width: 600px;
+      margin: 30px auto;
+    }
+
+    .answer-btn {
+      padding: 15px;
+      font-size: 20px;
+      background: #333;
+      border: 2px solid #555;
+      border-radius: 8px;
+      color: #fff;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .answer-btn:hover {
+      background: #555;
+    }
+
+    .correct {
+      background: green !important;
+    }
+
+    .wrong {
+      background: red !important;
+    }
+
+    #next-btn {
+      margin-top: 20px;
+      font-size: 22px;
+      padding: 12px 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Trò chơi từ vựng Bài 9</h1>
+  
+  <div id="question-area">
+    <div id="hira"></div>
+    <div id="kanji-han"></div>
+  </div>
+
+  <div class="answers" id="answers"></div>
+
+  <button id="next-btn" class="answer-btn">Câu tiếp theo</button>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
